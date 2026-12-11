@@ -1,0 +1,15 @@
+{
+  "name": "TFI Auction",
+  "short_name": "TFI Auction",
+  "description": "Bid for Telugu movies and build the team with the highest IMDb average.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17121a",
+  "theme_color": "#e8590c",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
